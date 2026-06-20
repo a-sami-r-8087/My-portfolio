@@ -1,0 +1,47 @@
+/* animations.css */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes glow {
+  from { box-shadow: 0 0 0px rgba(38,147,255,0.4); }
+  to { box-shadow: 0 0 8px 2px rgba(38,147,255,0.7); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-glow:hover {
+  animation: glow 0.5s ease-in-out infinite alternate;
+}
+
+/* Strong animations for sections */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+}
+section.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+/* New eye‑catchy animations */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseScale {
+  from { transform: scale(1); }
+  to   { transform: scale(1.05); }
+}
+@keyframes tilt {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(2deg); }
+  75%  { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Utility classes */
+.animate-slide-up { animation: slideUp 0.7s ease-out forwards; }
+.animate-pulse-scale:hover { animation: pulseScale 0.8s ease-in-out infinite alternate; }
+.animate-tilt:hover { animation: tilt 0.6s ease-in-out; }

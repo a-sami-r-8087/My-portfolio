@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md As Sami Rahman // Operational Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#0B0F19',
+                        surface: '#111827',
+                        primary: '#2563EB',
+                        accentTeal: '#0F9D58',
+                        textMain: '#E5E7EB',
+                        textMuted: '#9CA3AF',
+                        borderGlow: '#1F2937',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;550;600;700&family=JetBrains+Mono:wght@400;550&display=swap" rel="stylesheet" />
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/styles/icons.css" />
+    <link rel="stylesheet" href="/styles/animations.css" />
+    <link rel="stylesheet" href="/styles/portrait.css" />
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0B0F19;
+            color: #E5E7EB;
+        }
+    </style>
+</head>
+<body class="selection:bg-blue-600 selection:text-white min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 w-full border-b border-[#1F2937] bg-[#0B0F19]/80 backdrop-blur-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+            <a href="#" class="flex items-center gap-2.5 font-mono text-sm font-semibold tracking-wider text-[#E5E7EB]">
+                <span class="h-2 w-2 rounded-full bg-blue-600 animate-pulse"></span>
+                a.sami.r
+              </a>
+            
+            <nav class="hidden md:block">
+                <ul class="flex gap-8 text-sm font-medium text-[#9CA3AF]">
+                    <li><a href="#about" class="transition-colors hover:text-[#E5E7EB]">About</a></li>
+                    <li><a href="#skills" class="transition-colors hover:text-[#E5E7EB]">Skills</a></li>
+                    <li><a href="#projects" class="transition-colors hover:text-[#E5E7EB]">Projects</a></li>
+                    <li><a href="#learning" class="transition-colors hover:text-[#E5E7EB]">Learning Journey</a></li>
+                    <li><a href="#contact" class="transition-colors hover:text-[#E5E7EB]">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="rounded-md bg-blue-600/10 px-4 py-2 text-xs font-semibold tracking-wide text-blue-400 border border-blue-500/20 transition-all hover:bg-blue-600 hover:text-white">
+                Get in Touch
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden py-24 md:py-32 border-b border-[#1F2937] animate-fade-in animate-slide-up">
+            <!-- gradient overlay removed for minimal design -->
+            <div class="absolute top-1/4 left-1/2 -z-10 h-96 w-96 -translate-x-1/2 rounded-full bg-[#1a1e2b] blur-[64px]"></div>
+
+            <div class="mx-auto max-w-7xl px-6 relative z-10">
+                <div class="grid md:grid-cols-12 gap-12 items-center">
+                    <div class="md:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-900/20 border border-blue-500/30 text-blue-400 text-xs font-mono">
+                            <span class="h-1.5 w-1.5 rounded-full bg-blue-400 animate-ping"></span>
+                            Active Portfolio // Ready for Deployment
+                        </div>
+                        
+                        <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-[#E5E7EB]">
+                            Md As Sami Rahman
+                        </h1>
+                        
+                        <p class="text-lg md:text-xl font-mono text-blue-400 font-medium">
+                            Web Developer &bull; AI-Assisted Builder &bull; Cybersecurity Enthusiast
+                        </p>
+                        
+                        <p class="text-base md:text-lg text-[#9CA3AF] max-w-2xl leading-relaxed">
+                            I build modern websites, explore cybersecurity concepts, and use AI-assisted workflows to transform ideas into practical digital solutions. Currently focused on strengthening my development skills through hands-on projects and continuous learning.
+                        </p>
+
+                        <div class="flex flex-wrap gap-4 pt-4">
+                  <a 
+                    href="#projects" 
+                    class="inline-flex items-center gap-2 rounded-md bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition-all hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-900/20">
+                    View Projects
+                    <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                  </a>
+                  
+                  <a href="#contact" class="rounded-md bg-[#111827] px-5 py-3 text-sm font-semibold text-[#E5E7EB] border border-[#1F2937] transition-all hover:bg-[#1f2937] hover:border-[#9CA3AF] animate-glow">
+                      <i data-lucide="mail" class="h-4 w-4 mr-2"></i>Contact Me
+                    </a>
+
+                  <a 
+                    href="https://github.com/a-sami-r-8087" 
+                    target="_blank" 
+                    class="inline-flex items-center gap-2 rounded-md bg-[#111827] px-5 py-3 text-sm font-semibold text-[#E5E7EB] border border-[#1F2937] transition-all hover:bg-[#1f2937] hover:border-[#9CA3AF]">
+                    GitHub
+                    <i data-lucide="github" class="h-4 w-4"></i>
+                  </a>
+
+                  <div class="relative group cursor-not-allowed">
+                    <div class="inline-flex items-center gap-2 rounded-md bg-transparent px-5 py-3 text-sm font-semibold text-[#9CA3AF]/60 border border-[#1F2937]/50">
+                      Resume (Coming Soon)
+                    </div>
+                  </div>
+                </div>
+                    </div>
+
+                    <div class="md:col-span-5 flex justify-center">
+                        <div class="relative group">
+                            <div class="absolute -inset-1 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 opacity-20 blur-md transition duration-1000 group-hover:opacity-40 group-hover:duration-200"></div>
+                             <div class="relative overflow-hidden rounded-lg border border-[#1F2937] bg-transparent p-2">
+                                 <img                 src="hero_outline.png"
+                 alt="Md As Sami Rahman"
+                 class="profile-pic w-full max-w-[340px] md:max-w-full object-cover transition-all duration-500 animate-tilt"
+            />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 border-b border-[#1F2937] bg-[#111827]/40 animate-fade-in animate-slide-up">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="max-w-3xl space-y-6">
+                    
+                    <h2 class="text-3xl font-bold tracking-tight text-[#E5E7EB] flex items-center gap-2"><i data-lucide="user" class="h-6 w-6 text-primary"></i>About Me</h2>
+                    <div class="space-y-4 text-base md:text-lg text-[#9CA3AF] leading-relaxed">
+                        <p>
+                            Hello, I'm <strong class="text-[#E5E7EB]">Md As Sami Rahman</strong>. I am an aspiring web developer and technology enthusiast with a strong interest in cybersecurity and AI-assisted software development.
+                        </p>
+                        <p>
+                            My journey focuses on building practical digital solutions while continuously learning modern technologies and security concepts. I enjoy creating responsive websites, exploring how systems work, and using AI tools to improve development workflows.
+                        </p>
+                        <p>
+                            My goal is to combine creativity, technical knowledge, and problem-solving skills to build meaningful and reliable digital experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 border-b border-[#1F2937] animate-fade-in animate-slide-up">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="space-y-4 mb-12">
+
+                        <i data-lucide="code" class="h-4 w-4"></i>
+                        02 // Toolkit
+                    </div>
+                    <h2 class="text-3xl font-bold tracking-tight text-[#E5E7EB] flex items-center gap-2"><i data-lucide="code" class="h-6 w-6 text-primary"></i>Skills</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Technical Skills -->
+                    <div class="rounded-lg border border-[#1F2937] bg-[#111827] p-6 space-y-6">
+                        <h3 class="text-lg font-semibold text-[#E5E7EB] border-b border-[#1F2937] pb-3 flex items-center gap-2">
+                            <i data-lucide="code" class="h-4 w-4 text-blue-400"></i>
+                            Technical Stack
+                        </h3>
+                        
+                        <ul class="grid grid-cols-2 gap-4">
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">HTML5</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Core Competency</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">CSS3</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Core Competency</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">JavaScript</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Learning & Dev</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Responsive Design</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Applied Practice</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Git & GitHub</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Learning & Versioning</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">AI-Assisted Development</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Advanced Workflow</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors col-span-2">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Prompt Engineering</span>
+                                <span class="text-xs text-blue-400/80 font-mono mt-1">Systems Integration</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Professional Skills -->
+                    <div class="rounded-lg border border-[#1F2937] bg-[#111827] p-6 space-y-6">
+                        <h3 class="text-lg font-semibold text-[#E5E7EB] border-b border-[#1F2937] pb-3 flex items-center gap-2">
+                            <i data-lucide="shield" class="h-4 w-4 text-blue-400"></i>
+                            Professional & Methodological
+                        </h3>
+                        
+                        <ul class="grid grid-cols-2 gap-4">
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Problem Solving</span>
+                                <span class="text-xs text-[#9CA3AF] mt-1">Breaking down complex problems into manageable solutions.</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Research</span>
+                                <span class="text-xs text-[#9CA3AF] mt-1">Finding, evaluating, and understanding technical information.</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Continuous Learning</span>
+                                <span class="text-xs text-[#9CA3AF] mt-1">Actively learning new technologies and development practices.</span>
+                            </li>
+                            <li class="flex flex-col p-3 rounded-md bg-[#0B0F19] border border-[#1F2937]/50 hover:border-blue-500/30 transition-colors">
+                                <span class="text-sm font-semibold text-[#E5E7EB]">Communication</span>
+                                <span class="text-xs text-[#9CA3AF] mt-1">Presenting ideas clearly and documenting progress effectively.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 border-b border-[#1F2937] animate-fade-in animate-slide-up">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="space-y-4 mb-12">
+
+                        <i data-lucide="folder" class="h-4 w-4"></i>
+                        03 // Projects
+                    </div>
+                    <h2 class="text-3xl font-bold tracking-tight text-[#E5E7EB] flex items-center gap-2"><i data-lucide="folder" class="h-6 w-6 text-primary"></i>Projects</h2>
+                    <p class="text-sm text-[#9CA3AF]">
+                        Development repositories active. Inspect current live build stages below.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="group flex flex-col justify-between p-6 rounded-lg border border-[#1F2937] bg-[#111827] hover:border-blue-600/50 hover:shadow-xl hover:shadow-blue-900/5 transition-all">
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono text-blue-500">01 // ACTIVE BUILD</span>
+                                <span class="inline-flex items-center gap-1 rounded bg-yellow-400/10 px-2 py-0.5 text-[10px] font-mono font-medium text-yellow-400 border border-yellow-400/20 animate-pulse">
+                                    In Progress
+                                </span>
+                            </div>
+                            
+                            <h3 class="text-lg font-bold text-[#E5E7EB] group-hover:text-blue-400 transition-colors">
+                                Personal Portfolio Website
+                            </h3>
+                            
+                            <p class="text-sm text-[#9CA3AF] leading-relaxed">
+                                A premium developer portfolio, showcasing active learning logs, project structures, and core coding capability baselines.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-[#1F2937]/50 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">React</span>
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">Next.js</span>
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="group flex flex-col justify-between p-6 rounded-lg border border-[#1F2937] bg-[#111827] hover:border-blue-600/50 hover:shadow-xl hover:shadow-blue-900/5 transition-all">
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono text-blue-500">02 // ACTIVE BUILD</span>
+                                <span class="inline-flex items-center gap-1 rounded bg-yellow-400/10 px-2 py-0.5 text-[10px] font-mono font-medium text-yellow-400 border border-yellow-400/20 animate-pulse">
+                                    In Progress
+                                </span>
+                            </div>
+                            
+                            <h3 class="text-lg font-bold text-[#E5E7EB] group-hover:text-blue-400 transition-colors">
+                                Business Landing Page
+                            </h3>
+                            
+                            <p class="text-sm text-[#9CA3AF] leading-relaxed">
+                                A modern, responsive storefront landing page targeting high conversion metrics and clean client component structures.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-[#1F2937]/50 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">HTML5</span>
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">CSS3</span>
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="group flex flex-col justify-between p-6 rounded-lg border border-[#1F2937] bg-[#111827] hover:border-blue-600/50 hover:shadow-xl hover:shadow-blue-900/5 transition-all">
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono text-blue-500">03 // ACTIVE BUILD</span>
+                                <span class="inline-flex items-center gap-1 rounded bg-yellow-400/10 px-2 py-0.5 text-[10px] font-mono font-medium text-yellow-400 border border-yellow-400/20 animate-pulse">
+                                    In Progress
+                                </span>
+                            </div>
+                            
+                            <h3 class="text-lg font-bold text-[#E5E7EB] group-hover:text-blue-400 transition-colors">
+                                Task Management App
+                            </h3>
+                            
+                            <p class="text-sm text-[#9CA3AF] leading-relaxed">
+                                An organized, utility-focused client app for handling prioritized goals, security checklists, and daily project sprints.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-[#1F2937]/50 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">React</span>
+                            <span class="text-[11px] font-mono bg-[#0B0F19] px-2 py-1 rounded border border-[#1F2937] text-[#9CA3AF]">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Journey Section -->
+        <section id="learning" class="py-24 border-b border-[#1F2937] animate-fade-in animate-slide-up">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="grid md:grid-cols-12 gap-12 items-center">
+                    <div class="md:col-span-6 space-y-6">
+
+                            <i data-lucide="book-open" class="h-4 w-4"></i>
+                            04 // Roadmap
+                        </div>
+                        
+                        <h2 class="text-3xl font-bold tracking-tight text-[#E5E7EB]">
+                            Learning Journey
+                        </h2>
+                        
+                        <p class="text-base text-[#9CA3AF] leading-relaxed">
+                            Every project teaches me something new. My current focus is strengthening my web development skills while exploring cybersecurity concepts and AI-assisted workflows.
+                          </p>
+
+                        <div class="rounded-lg border border-blue-500/20 bg-blue-950/10 p-4 border-l-4 border-l-blue-600">
+                            <p class="text-sm text-blue-400 font-mono">
+                                "Continuous optimization is the key to building secure and bulletproof digital ecosystems."
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-6 space-y-4">
+                        <div class="flex items-center gap-3 p-4 rounded-lg bg-[#111827] border border-[#1F2937] hover:border-blue-500/20 transition-all">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-400 flex-shrink-0"></i>
+                            <span class="text-sm font-semibold text-[#E5E7EB]">Modern Web Development</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-lg bg-[#111827] border border-[#1F2937] hover:border-blue-500/20 transition-all">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-400 flex-shrink-0"></i>
+                            <span class="text-sm font-semibold text-[#E5E7EB]">JavaScript Fundamentals</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-lg bg-[#111827] border border-[#1F2937] hover:border-blue-500/20 transition-all">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-400 flex-shrink-0"></i>
+                            <span class="text-sm font-semibold text-[#E5E7EB]">Responsive UI Design</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-lg bg-[#111827] border border-[#1F2937] hover:border-blue-500/20 transition-all">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-400 flex-shrink-0"></i>
+                            <span class="text-sm font-semibold text-[#E5E7EB]">Cybersecurity Concepts</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-lg bg-[#111827] border border-[#1F2937] hover:border-blue-500/20 transition-all">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-blue-400 flex-shrink-0"></i>
+                            <span class="text-sm font-semibold text-[#E5E7EB]">AI-Assisted Development Workflows</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 animate-slide-up">
+            <div class="mx-auto max-w-7xl px-6">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="space-y-6">
+
+                            <i data-lucide="mail" class="h-4 w-4"></i>
+                            05 // Communications
+                        </div>
+                        
+                        <h2 class="text-3xl font-bold tracking-tight text-[#E5E7EB]">
+                            Get In Touch
+                        </h2>
+                        
+                        <p class="text-[#9CA3AF] max-w-md">
+                            Have a question, feedback, or a project concept? Send a secure handshake message below.
+                        </p>
+
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-center gap-3 text-sm text-[#9CA3AF]">
+                                <i data-lucide="map-pin" class="h-4 w-4 text-blue-500"></i>
+                                <span>Ashulia, Savar, Dhaka, Bangladesh</span>
+                            </div>
+
+                            <a href="mailto:a.sami.r.8087@gmail.com" class="flex items-center gap-3 text-sm text-[#9CA3AF] hover:text-[#E5E7EB] transition-colors">
+                                <i data-lucide="mail" class="h-4 w-4 text-blue-500"></i>
+                                <span>a.sami.r.8087@gmail.com</span>
+                            </a>
+
+                            <div class="flex items-center gap-3 text-sm text-[#9CA3AF]">
+                                <i data-lucide="phone" class="h-4 w-4 text-blue-500"></i>
+                                <span>+8801753190374</span>
+                            </div>
+                        </div>
+
+                        <!-- Social Connects -->
+                        <div class="flex gap-4 pt-6">
+                            <a href="https://github.com/a-sami-r-8087" target="_blank" rel="noreferrer" class="p-3 rounded-md bg-[#111827] border border-[#1F2937] hover:border-blue-600 hover:text-blue-400 transition-all" aria-label="GitHub Profile">
+                                <i data-lucide="github" class="h-5 w-5"></i>
+                            </a>
+
+                            <a href="https://linkedin.com/in/a-sami-r-8087-placeholder" target="_blank" rel="noreferrer" class="p-3 rounded-md bg-[#111827] border border-[#1F2937] hover:border-blue-600 hover:text-blue-400 transition-all" aria-label="LinkedIn Profile">
+                                <i data-lucide="linkedin" class="h-5 w-5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Secure Form -->
+                    <div class="rounded-lg border border-[#1F2937] bg-[#111827] p-8">
+                        <form id="contactForm" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-xs font-mono uppercase tracking-wider text-[#9CA3AF] mb-2">Name</label>
+                                <input type="text" id="name" required class="w-full rounded bg-[#0B0F19] border border-[#1F2937] px-4 py-3 text-sm text-[#E5E7EB] focus:outline-none focus:border-blue-600 transition-all" placeholder="Your Name">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-xs font-mono uppercase tracking-wider text-[#9CA3AF] mb-2">Email Address</label>
+                                <input type="email" id="email" required class="w-full rounded bg-[#0B0F19] border border-[#1F2937] px-4 py-3 text-sm text-[#E5E7EB] focus:outline-none focus:border-blue-600 transition-all" placeholder="name@example.com">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-mono uppercase tracking-wider text-[#9CA3AF] mb-2">Message</label>
+                                <textarea id="message" rows="4" required class="w-full rounded bg-[#0B0F19] border border-[#1F2937] px-4 py-3 text-sm text-[#E5E7EB] focus:outline-none focus:border-blue-600 transition-all resize-none" placeholder="Type your message..."></textarea>
+                            </div>
+
+                            <button type="submit" id="submitBtn" class="w-full inline-flex justify-center items-center gap-2 rounded-md bg-blue-600 py-3 text-sm font-semibold text-white transition-all hover:bg-blue-700">
+                                <span>Send Message</span>
+                                <i data-lucide="send" class="h-4 w-4"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#1F2937] bg-[#0B0F19] py-8">
+        <div class="mx-auto max-w-7xl px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-[#9CA3AF]">
+            <div>
+                Md As Sami Rahman &bull; &copy; 2026
+            </div>
+            <div class="flex gap-4">
+                <a href="#about" class="hover:text-[#E5E7EB] transition-colors">About</a>
+                <a href="#skills" class="hover:text-[#E5E7EB] transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-[#E5E7EB] transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-[#E5E7EB] transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons & Simple Form Simulation -->
+    <script>
+        lucide.createIcons();
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submitBtn');
+            const originalHTML = submitBtn.innerHTML;
+            
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>Transmitting...</span>';
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = '<span>Message Received!</span>';
+                document.getElementById('contactForm').reset();
+                setTimeout(() => {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalHTML;
+                }, 3000);
+            }, 1200);
+        });
+    </script>
+</body>
+</html>

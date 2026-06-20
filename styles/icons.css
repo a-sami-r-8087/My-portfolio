@@ -1,0 +1,5 @@
+/* icons.css */
+/* Lucide icons are rendered via data-lucide attributes; this file can contain custom sizing if needed */
+[data-lucide] {
+  vertical-align: middle;
+}
